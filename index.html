@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+          <html>
+            <head>
+              <title>Chat Room</title>
+              <style>
+                html, body {
+                  margin: 0;
+                  padding: 0;
+                  height: 100%;
+                  background: transparent;
+                  overflow: hidden;
+                }
+                widgetbot {
+                  width: 100% !important;
+                  height: 100% !important;
+                  display: block;
+                }
+              </style>
+            </head>
+            <body>
+              <widgetbot
+                server="1407205164280188928"
+                channel="1407205164946817036"
+              ></widgetbot>
+              <script src="https://cdn.jsdelivr.net/npm/@widgetbot/html-embed"><\/script>
+            </body>
+          </html>
+        `;
+
+        // Inject the HTML content
+        chatTab.document.write(chatHTML);
+        chatTab.document.close();
+      }
+    </script>
+  </body>
+</html>
